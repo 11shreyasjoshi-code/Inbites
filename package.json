@@ -1,0 +1,16 @@
+{
+  "name": "savoura",
+  "version": "1.0.0",
+  "description": "SAVOURA - Personalized Food Decision Engine",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && node seed.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["savoura", "food-decision", "react", "express", "mongodb", "leaflet"],
+  "author": "",
+  "license": "ISC"
+}
